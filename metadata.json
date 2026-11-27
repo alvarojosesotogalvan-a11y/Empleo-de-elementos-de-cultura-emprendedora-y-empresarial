@@ -1,0 +1,6 @@
+{
+  "name": "Ruta Emprendedora de Luisito — Competencia 240201529",
+  "description": "Prototipo pedagógico e interactivo de estudio de caso para el Técnico Laboral en Servicios y Operaciones Microfinancieras (SENA). Recorre los 4 resultados de aprendizaje de cultura emprendedora con sesiones semanales, planeación pedagógica y materiales de apoyo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
